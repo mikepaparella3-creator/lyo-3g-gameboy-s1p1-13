@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c880496b3931f14eb4f14e39d757241, type: 3}
+  m_Name: CraftingDictionary
+  m_EditorClassIdentifier: Assembly-CSharp::CraftingDictionary
+  craftingOptions:
+  - {fileID: 11400000, guid: 36739ed2c812a5b42b3cead05b3a863b, type: 2}
+  - {fileID: 11400000, guid: 757401292bf16204baa8f5a67b454af5, type: 2}
+  - {fileID: 11400000, guid: 682e75f5ab68828478e24a0d8ca7c8c5, type: 2}
+  - {fileID: 11400000, guid: 77f1c0dab17858945895b967d144f863, type: 2}
+  - {fileID: 11400000, guid: 6a1945da49f26af4d9ea20180746d0f4, type: 2}
+  - {fileID: 11400000, guid: 0f2d7f6ad11417144a595234c17baebe, type: 2}

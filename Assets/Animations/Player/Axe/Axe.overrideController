@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Axe
+  m_Controller: {fileID: 9100000, guid: 69b13a0418a73044fb9b18696be4b6f6, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 63623bbdff1adf44e9716e42bf122f32, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: dbec321694fb68b469039e596574698f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 906ec35b4980ab645b9ba8e1a8e8c4e6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c41f0c9ebe726c34d83619d717844cb1, type: 2}

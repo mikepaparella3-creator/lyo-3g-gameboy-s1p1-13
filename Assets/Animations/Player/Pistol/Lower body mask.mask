@@ -1,0 +1,587 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Lower body mask
+  m_Mask: 01000000000000000000000001000000010000000000000000000000000000000000000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: Cube
+    m_Weight: 0
+  - m_Path: metarig
+    m_Weight: 0
+  - m_Path: metarig/spine
+    m_Weight: 0
+  - m_Path: metarig/spine/pelvis.L
+    m_Weight: 0
+  - m_Path: metarig/spine/pelvis.L/pelvis.L_end
+    m_Weight: 0
+  - m_Path: metarig/spine/pelvis.R
+    m_Weight: 0
+  - m_Path: metarig/spine/pelvis.R/pelvis.R_end
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/neck
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/neck/head
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/neck/head/head_end
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L/f_index.01.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L/f_index.01.L/f_index.02.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L/f_index.01.L/f_index.02.L/f_index.03.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L/f_index.01.L/f_index.02.L/f_index.03.L/f_index.03.L_end
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L/thumb.01.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L/thumb.01.L/thumb.02.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L/thumb.01.L/thumb.02.L/thumb.03.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.01.L/thumb.01.L/thumb.02.L/thumb.03.L/thumb.03.L_end
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.04.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.04.L/f_pinky.01.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.04.L/f_pinky.01.L/f_pinky.02.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.04.L/f_pinky.01.L/f_pinky.02.L/f_pinky.03.L
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.L/upper_arm.L/forearm.L/hand.L/palm.04.L/f_pinky.01.L/f_pinky.02.L/f_pinky.03.L/f_pinky.03.L_end
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R/f_index.01.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R/f_index.01.R/f_index.02.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R/f_index.01.R/f_index.02.R/f_index.03.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R/f_index.01.R/f_index.02.R/f_index.03.R/f_index.03.R_end
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R/thumb.01.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R/thumb.01.R/thumb.02.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R/thumb.01.R/thumb.02.R/thumb.03.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.01.R/thumb.01.R/thumb.02.R/thumb.03.R/thumb.03.R_end
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.04.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.04.R/f_pinky.01.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.04.R/f_pinky.01.R/f_pinky.02.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.04.R/f_pinky.01.R/f_pinky.02.R/f_pinky.03.R
+    m_Weight: 0
+  - m_Path: metarig/spine/spine.001/spine.002/chest/shoulder.R/upper_arm.R/forearm.R/hand.R/palm.04.R/f_pinky.01.R/f_pinky.02.R/f_pinky.03.R/f_pinky.03.R_end
+    m_Weight: 0
+  - m_Path: metarig/spine/thigh.L
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.L/shin.L
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.L/shin.L/foot.L
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.L/shin.L/foot.L/heel.02.L
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.L/shin.L/foot.L/heel.02.L/heel.02.L_end
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.L/shin.L/foot.L/toe.L
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.R
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.R/shin.R
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.R/shin.R/foot.R
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.R/shin.R/foot.R/heel.02.R
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.R/shin.R/foot.R/heel.02.R/heel.02.R_end
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.R/shin.R/foot.R/toe.R
+    m_Weight: 1
+  - m_Path: metarig/spine/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+    m_Weight: 1
+  - m_Path: WGTS_rig
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_Bone_fk
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_breast.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_breast.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.L.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.L.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.L.004
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.R.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.R.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.B.R.004
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.T.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.T.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.T.L.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.T.L.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.T.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.T.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.T.R.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_brow.T.R.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_cheek.B.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_cheek.B.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_cheek.T.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_cheek.T.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_chest
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_chin
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_chin.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_chin.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_chin.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_chin.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_ear.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_ear.L.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_ear.L.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_ear.L.004
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_ear.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_ear.R.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_ear.R.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_ear.R.004
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_eye.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_eye.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_eyes
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.01.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.01.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.01.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.01.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.01_master.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.01_master.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.02.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.02.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.03.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_index.03.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.01.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.01.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.01.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.01.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.01_master.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.01_master.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.02.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.02.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.03.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_middle.03.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.01.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.01.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.01.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.01.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.01_master.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.01_master.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.02.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.02.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.03.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_pinky.03.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.01.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.01.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.01.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.01.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.01_master.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.01_master.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.02.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.02.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.03.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_f_ring.03.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_fk.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_fk.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_heel_ik.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_heel_ik.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_ik.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_ik.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_spin_ik.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_spin_ik.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_tweak.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_foot_tweak.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_forearm_fk.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_forearm_fk.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_forearm_tweak.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_forearm_tweak.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_forearm_tweak.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_forearm_tweak.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_hand_fk.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_hand_fk.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_hand_ik.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_hand_ik.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_hand_tweak.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_hand_tweak.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_head
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_hips
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_jaw
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_jaw.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_jaw.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_jaw.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_jaw.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_jaw_master
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.B.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.B.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.B.L.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.B.L.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.B.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.B.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.B.R.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.B.R.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.T.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.T.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.T.L.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.T.L.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.T.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.T.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.T.R.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lid.T.R.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lip.B
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lip.B.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lip.B.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lip.T
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lip.T.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lip.T.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lips.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_lips.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_master_eye.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_master_eye.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_neck
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.004
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.005
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_nose_master
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_palm.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_palm.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_root
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_shin_fk.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_shin_fk.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_shin_tweak.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_shin_tweak.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_shin_tweak.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_shin_tweak.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_shoulder.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_shoulder.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_spine_fk
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_spine_fk.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_spine_fk.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_spine_fk.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_teeth.B
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_teeth.T
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_fk.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_fk.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_ik.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_ik.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_ik_target.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_ik_target.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_parent.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_parent.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_tweak.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_tweak.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_tweak.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thigh_tweak.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.01.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.01.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.01.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.01.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.01_master.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.01_master.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.02.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.02.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.03.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_thumb.03.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_toe.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_toe.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tongue
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tongue.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tongue.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tongue.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tongue_master
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_torso
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_Bone
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_Bone.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_NECK
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_NECK.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_spine
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_spine.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_spine.002
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_spine.003
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_spine.004
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_tweak_spine.005
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_fk.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_fk.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_ik.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_ik.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_ik_target.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_ik_target.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_parent.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_parent.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_tweak.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_tweak.L.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_tweak.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_upper_arm_tweak.R.001
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_VIS_thigh_ik_pole.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_VIS_thigh_ik_pole.R
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_VIS_upper_arm_ik_pole.L
+    m_Weight: 0
+  - m_Path: WGTS_rig/WGT-rig_VIS_upper_arm_ik_pole.R
+    m_Weight: 0
